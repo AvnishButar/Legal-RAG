@@ -1,3 +1,4 @@
 .env
 __pycache__/
 *.pyc
+en_legal_ner_trf.whl
